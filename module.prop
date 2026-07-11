@@ -1,0 +1,6 @@
+id=kakao_tablet_spoof
+name=KakaoTalk Tablet Spoofer
+version=v1.0.0
+versionCode=1
+author=frog9032
+description=Spoofs device model and build characteristics to enable KakaoTalk tablet (dual-pane) mode. Optional DPI override for full sw600dp layout.

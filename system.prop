@@ -1,0 +1,14 @@
+# ==========================================================
+#  KakaoTalk Tablet Spoofer - system.prop
+#  KernelSU가 post-fs-data 단계에서 resetprop로 자동 로드함
+#  (모델명만 위장 — DPI/레이아웃/characteristics 는 건드리지 않음)
+# ==========================================================
+
+# --- 모델명 스푸핑: Galaxy Tab S8 (SM-X700) ---
+# 파티션별 변형까지 모두 덮어써야 최종 ro.product.model 이 바뀜
+ro.product.model=SM-X700
+ro.product.system.model=SM-X700
+ro.product.vendor.model=SM-X700
+ro.product.odm.model=SM-X700
+ro.product.product.model=SM-X700
+ro.product.system_ext.model=SM-X700

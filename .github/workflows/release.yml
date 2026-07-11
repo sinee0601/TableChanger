@@ -1,0 +1,28 @@
+name: Build and Release
+
+# 'v' 로 시작하는 태그를 푸시하면 zip 을 빌드해 릴리스에 첨부한다.
+# 예:  git tag v1.0.0 && git push origin v1.0.0
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build module zip
+        shell: pwsh
+        run: ./build.ps1
+
+      - name: Create GitHub Release and upload asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: kakao_tablet_spoof.zip
+          generate_release_notes: true
